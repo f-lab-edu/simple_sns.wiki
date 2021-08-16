@@ -1,1 +1,1 @@
-Welcome to the simple_sns wiki!
+인스타그램과 유사한 SNS 서비스 입니다.
