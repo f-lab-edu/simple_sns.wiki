@@ -1,1 +1,0 @@
-![flab_erd](https://user-images.githubusercontent.com/61769145/129548502-bdd3b696-0b63-4c6a-91f0-82f2c75407c5.PNG)
